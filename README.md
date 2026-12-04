@@ -16,14 +16,14 @@ A clean, modern and responsive to-do list web app to help you stay organized and
 
 <img width="1920" height="904" alt="image" src="https://github.com/user-attachments/assets/0e22efe4-fe54-4d17-b3cd-9c0578ba3516" />
 
-🔗 **Live Demo:** [Click here to try the app](https://uzairsolangi.github.io/todo-app/)
+🔗 **Live Demo:** [Click here to try the app](https://fatymaidrees.github.io/todo-app/)
 
 🚀 Getting Started
 
 To run the project locally:
 1. Clone the repository:
    ```bash
-   git clone https://github.com/uzairsolangi/todo-app.git  
+   git clone https://github.com/fatymaidrees/todo-app.git  
 2. Open index.html in your browser.
 
 🛠️ Built With
@@ -43,8 +43,8 @@ todo-app/
     ├── light-mode.png
 
 🙋‍♂️ Author
-Allah Dino/Uzair
-📎[GitHub Profile](https://github.com/uzairsolangi)
+Fatyma Idrees
+📎[GitHub Profile](https://github.com/fatymaidrees)
 
 📃 License
 This project is open source and available under the [MIT License](LICENSE).
