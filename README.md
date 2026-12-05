@@ -16,7 +16,7 @@ A clean, modern and responsive to-do list web app to help you stay organized and
 
 <img width="1920" height="904" alt="image" src="https://github.com/user-attachments/assets/0e22efe4-fe54-4d17-b3cd-9c0578ba3516" />
 
-🔗 **Live Demo:**  [Click here to try the app] (https://fatimaidrees109-pixel.github.io/Todoapp/)
+🔗 **Live Demo:**  [Click here to try the app] (https://fatimaidrees109-pixel.github.io/todoapp/)
 🚀 Getting Started
 
 To run the project locally:
