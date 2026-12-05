@@ -12,7 +12,8 @@ A clean, modern and responsive to-do list web app to help you stay organized and
 
 📸 Preview
 
-<img width="1920" height="913" alt="image" src="https://github.com/user-attachments/assets/c14d606d-308b-47f8-981e-0d87f2b66a5b" />
+<img width="1364" height="631" alt="image" src="https://github.com/user-attachments/assets/b26b6101-7957-4f17-9e46-1ec0b7ce5fd3" />
+
 
 <img width="1920" height="904" alt="image" src="https://github.com/user-attachments/assets/0e22efe4-fe54-4d17-b3cd-9c0578ba3516" />
 
