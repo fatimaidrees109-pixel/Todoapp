@@ -2,7 +2,7 @@
 body {
     font-family: Arial, sans-serif;
     background: #f0f2f5;
-    background-image: url('./assets/background.jpg');
+    background-image:linear-gradient(135deg, #ff9a8b, #ff5252);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
